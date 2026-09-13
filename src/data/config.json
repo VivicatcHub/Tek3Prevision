@@ -1,0 +1,342 @@
+{
+  "title": "Tek3 — 2026 / 2027",
+  "timelineStart": "2026-08-31",
+  "timelineEnd": "2027-08-23",
+  "minTotalCredits": 60,
+  "roadblocks": [
+    {
+      "id": "pro",
+      "name": "S5 - PRO",
+      "color": "#3b82f6",
+      "minCredits": 8,
+      "projects": [
+        {
+          "id": "survivor",
+          "name": "Customer relationship",
+          "subtitle": "G-SVR-500",
+          "startDate": "2026-08-31",
+          "endDate": "2026-09-11",
+          "people": 4,
+          "credits": 4
+        },
+        {
+          "id": "part-time",
+          "name": "Part time",
+          "subtitle": "G-PRO-500",
+          "startDate": "2026-09-14",
+          "endDate": "2027-02-22",
+          "people": 1,
+          "credits": 8
+        }
+      ]
+    },
+    {
+      "id": "pro2",
+      "name": "S6 - PRO",
+      "color": "#f43f5e",
+      "minCredits": 20,
+      "projects": [
+        {
+          "id": "internship",
+          "name": "Internship",
+          "subtitle": "G-PRO-600",
+          "startDate": "2027-03-29",
+          "endDate": "2027-08-23",
+          "people": 1,
+          "credits": 20
+        }
+      ]
+    },
+    {
+      "id": "eip",
+      "name": "S6 - EIP",
+      "color": "#eab308",
+      "minCredits": 10,
+      "projects": [
+        {
+          "id": "ideation",
+          "name": "Idéation",
+          "credits": 0
+        },
+        {
+          "id": "consolidation",
+          "name": "Consolidation",
+          "startDate": "2027-02-08",
+          "endDate": "2027-02-22",
+          "credits": 0
+        },
+        {
+          "id": "prototype-1",
+          "name": "Prototype #1",
+          "startDate": "2027-03-01",
+          "endDate": "2027-03-01",
+          "credits": 0
+        },
+        {
+          "id": "workshops",
+          "name": "Workshops",
+          "startDate": "2027-03-08",
+          "endDate": "2027-03-08",
+          "credits": 0
+        },
+        {
+          "id": "action-plan-works",
+          "name": "Action Plan",
+          "startDate": "2027-03-15",
+          "endDate": "2027-03-15",
+          "credits": 10,
+          "mandatory": true
+        }
+      ]
+    },
+    {
+      "id": "soft",
+      "name": "S5 - Soft Skills",
+      "color": "#f97316",
+      "minCredits": 2,
+      "projects": [
+        {
+          "id": "devils-advocate",
+          "name": "Devil's Advocate",
+          "subtitle": "G-PRO-510",
+          "startDate": "2026-09-21",
+          "endDate": "2026-10-04",
+          "people": 1,
+          "credits": 0
+        },
+        {
+          "id": "presentation_brochure",
+          "name": "Presentation Brochure",
+          "startDate": "2026-10-12",
+          "endDate": "2026-10-25",
+          "subtitle": "G-PRO-510",
+          "people": 1,
+          "credits": 0
+        },
+        {
+          "id": "personnal_development",
+          "name": "Personnal development",
+          "subtitle": "G-PCP-500",
+          "credits": 2,
+          "people": 1
+        },
+        {
+          "id": "international_communication",
+          "name": "International communication",
+          "subtitle": "G-ENG-500",
+          "startDate": "2026-09-14",
+          "endDate": "2026-11-30",
+          "credits": 2,
+          "people": 1
+        },
+        {
+          "id": "technical_interview_preparation",
+          "name": "Technical interview preparation",
+          "subtitle": "G-CUS-500",
+          "credits": 2
+        },
+        {
+          "id": "networking_and_cohesion",
+          "name": "Networking & Cohesion",
+          "subtitle": "G-EPI-604",
+          "credits": 2
+        },
+        {
+          "id": "geeks-magazine",
+          "name": "Geeks Magazine",
+          "subtitle": "G-PRO-510",
+          "people": 5,
+          "startDate": "2026-11-23",
+          "endDate": "2026-12-20",
+          "credits": 2
+        }
+      ]
+    },
+    {
+      "id": "inov",
+      "name": "S5 - Innovation & Acculturation",
+      "color": "#22c55e",
+      "minCredits": 3,
+      "projects": [
+        {
+          "id": "hackathon_1",
+          "name": "Hackathon 1",
+          "subtitle": "G-INN-610",
+          "credits": 1,
+          "mandatory": true
+        },
+        {
+          "id": "hackathon_2",
+          "name": "Hackathon 2",
+          "subtitle": "G-INN-611",
+          "credits": 1
+        },
+        {
+          "id": "project_1",
+          "name": "Projet 1",
+          "subtitle": "G-INN-620",
+          "credits": 2
+        },
+        {
+          "id": "project_2",
+          "name": "Projet 2",
+          "subtitle": "G-INN-621",
+          "credits": 2
+        },
+        {
+          "id": "user_group_1",
+          "name": "User group 1",
+          "subtitle": "G-INN-630",
+          "credits": 2
+        },
+        {
+          "id": "user_group_2",
+          "name": "User group 2",
+          "subtitle": "G-INN-631",
+          "credits": 2
+        },
+        {
+          "id": "tech_conferences_20h",
+          "name": "Tech conferences 20H",
+          "subtitle": "G-INN-601",
+          "credits": 1
+        }
+      ]
+    },
+    {
+      "id": "found",
+      "name": "S5 - Technical Expertise - Technical foundation",
+      "color": "#a855f7",
+      "minCredits": 14,
+      "projects": [
+        {
+          "id": "r-type",
+          "name": "Rtype",
+          "subtitle": "G-ING-500",
+          "startDate": "2026-09-28",
+          "endDate": "2026-11-08",
+          "credits": 6,
+          "people": 4
+        },
+        {
+          "id": "sensai",
+          "name": "Sensai",
+          "subtitle": "G-AIA-500",
+          "startDate": "2026-09-21",
+          "endDate": "2026-11-01",
+          "credits": 6,
+          "people": 4
+        },
+        {
+          "id": "bloodhound",
+          "name": "Bloodhound",
+          "subtitle": "G-SEC-500",
+          "startDate": "2026-09-14",
+          "endDate": "2026-10-25",
+          "credits": 6,
+          "people": 2
+        },
+        {
+          "id": "area-plus-plus",
+          "name": "Area++",
+          "subtitle": "G-YEP-500",
+          "startDate": "2026-11-23",
+          "endDate": "2027-01-17",
+          "credits": 8,
+          "people": 4,
+          "mandatory": true
+        }
+      ]
+    },
+    {
+      "id": "suppl",
+      "name": "S5 - Technical Expertise - Technical supplement",
+      "color": "#14b8a6",
+      "minCredits": 3,
+      "projects": [
+        {
+          "id": "dashboard",
+          "name": "Web fullstack - Dashboard",
+          "subtitle": "G-WEB-500",
+          "startDate": "2026-09-14",
+          "endDate": "2026-10-11",
+          "credits": 3,
+          "people": 2
+        },
+        {
+          "id": "my-torch",
+          "name": "my_torch",
+          "subtitle": "G-CNA-510",
+          "startDate": "2026-10-12",
+          "endDate": "2026-11-08",
+          "credits": 3,
+          "people": 2
+        },
+        {
+          "id": "bernstein",
+          "name": "Advanced devops - Bernstein",
+          "subtitle": "G-DOP-500",
+          "startDate": "2026-10-05",
+          "endDate": "2026-11-01",
+          "credits": 3,
+          "people": 2
+        },
+        {
+          "id": "my-pgp",
+          "name": "my_PGP",
+          "subtitle": "G-CNA-500",
+          "startDate": "2026-09-21",
+          "endDate": "2026-10-18",
+          "credits": 3,
+          "people": 2
+        }
+      ]
+    },
+    {
+      "id": "rncp",
+      "name": "RNCP",
+      "color": "#64748b",
+      "minCredits": 0,
+      "projects": [
+        {
+          "id": "jury",
+          "name": "Jury International",
+          "startDate": "2027-01-18",
+          "endDate": "2027-01-24",
+          "credits": 0
+        },
+        {
+          "id": "rncp-2-4",
+          "name": "RNCP 2-4",
+          "startDate": "2027-01-25",
+          "endDate": "2027-01-31",
+          "credits": 0
+        },
+        {
+          "id": "rncp-1",
+          "name": "RNCP 1",
+          "startDate": "2027-03-15",
+          "endDate": "2027-03-15",
+          "credits": 0,
+          "mandatory": true
+        }
+      ]
+    },
+    {
+      "id": "ratt",
+      "name": "RATT",
+      "color": "#94a3b8",
+      "minCredits": 0,
+      "projects": [
+        {
+          "id": "rattrapages",
+          "name": "Rattrapages",
+          "subtitle": "session de rattrapage",
+          "startDate": "2027-01-18",
+          "endDate": "2027-01-25",
+          "credits": 0
+        }
+      ]
+    }
+  ]
+}
