@@ -4,6 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Settings } from "lucide-react";
 import { ThemeToggle } from "@/components/theme-toggle";
+import { DriveButton } from "@/components/drive-button";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 
@@ -16,6 +17,7 @@ export function NavBar({ title }: { title: string }) {
         {title}
       </Link>
       <nav className="flex items-center gap-2">
+        <DriveButton />
         <Button
           render={<Link href="/reglages" />}
           nativeButton={false}

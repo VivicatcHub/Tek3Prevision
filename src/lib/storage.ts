@@ -10,6 +10,13 @@ export type Progress = Record<string, number>;
 
 const listeners = new Map<string, Set<() => void>>();
 
+/** Appelé quand les crédits (obtenus ou prévus) changent localement : sert à la synchro Drive. */
+const creditListeners = new Set<() => void>();
+export function onCreditsChange(listener: () => void): () => void {
+  creditListeners.add(listener);
+  return () => creditListeners.delete(listener);
+}
+
 function subscribe(key: string) {
   return (onStoreChange: () => void) => {
     let set = listeners.get(key);
@@ -38,7 +45,7 @@ function getServerSnapshot(): string | null {
   return null;
 }
 
-function writeRaw(key: string, value: string | null) {
+function writeRaw(key: string, value: string | null, fromSync = false) {
   try {
     if (value === null) window.localStorage.removeItem(key);
     else window.localStorage.setItem(key, value);
@@ -46,6 +53,27 @@ function writeRaw(key: string, value: string | null) {
     // stockage indisponible (navigation privée, quota...) : on ignore silencieusement
   }
   emit(key);
+  if (!fromSync && (key === PROGRESS_KEY || key === FORECAST_KEY)) creditListeners.forEach((l) => l());
+}
+
+function readRecord(key: string): Progress {
+  try {
+    const parsed = JSON.parse(readRaw(key) ?? "{}") as unknown;
+    return parsed && typeof parsed === "object" ? (parsed as Progress) : {};
+  } catch {
+    return {};
+  }
+}
+
+/** Crédits obtenus et prévus, pour les envoyer sur le Drive. */
+export function readCredits(): { progress: Progress; forecast: Progress } {
+  return { progress: readRecord(PROGRESS_KEY), forecast: readRecord(FORECAST_KEY) };
+}
+
+/** Remplace les crédits par ceux du Drive (sans les renvoyer). */
+export function replaceCredits(credits: { progress?: Progress; forecast?: Progress }) {
+  writeRaw(PROGRESS_KEY, JSON.stringify(credits.progress ?? {}), true);
+  writeRaw(FORECAST_KEY, JSON.stringify(credits.forecast ?? {}), true);
 }
 
 /** Petit magasin générique {projectId: crédits}, partagé par "obtenus" et "prévus". */

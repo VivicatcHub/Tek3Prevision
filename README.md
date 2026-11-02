@@ -22,3 +22,15 @@ Toute contribution passe par une Pull Request (pas de push direct sur `main`).
 ## Déploiement
 
 Le projet est prêt pour un déploiement sans configuration sur [Vercel](https://vercel.com) (détection automatique de Next.js).
+
+## Stockage : navigateur ou Google Drive
+
+Dans **Réglages → Stockage**, on choisit où sont gardés les crédits obtenus et prévus :
+
+- **Ce navigateur** (par défaut) : `localStorage` uniquement.
+- **Google Drive** : les crédits sont enregistrés dans `Tek3Prevision data.json` sur le Drive (le plus récent gagne, le `localStorage` sert de cache). Un bouton « Drive » dans la barre affiche l'état de la synchro. Le Vivi Dashboard lit ce fichier pour afficher les deadlines et les crédits par roadblock.
+
+- Variable d'environnement `NEXT_PUBLIC_GOOGLE_CLIENT_ID` : le **même** client OAuth que ToDoCharts et le Vivi Dashboard (le scope `drive.file` ne montre un fichier qu'aux applications du même client).
+- Dans la Google Cloud Console, ajouter l'origine du site (ex. `https://tek3-prevision.vercel.app`, et `http://localhost:3000` en local) aux « Origines JavaScript autorisées » de ce client.
+
+Sans la variable, seul le stockage navigateur est proposé et l'app marche comme avant.
