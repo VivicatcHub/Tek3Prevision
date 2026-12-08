@@ -36,14 +36,14 @@ Dans **Réglages → Stockage**, on choisit où sont gardés les crédits obtenu
 
 ![Page Réglages](docs/screenshots/settings.png)
 
-| Mode | Où | Détail |
-| ---- | -- | ------ |
-| **Ce navigateur** (par défaut) | `localStorage` | Rien ne quitte l'appareil |
-| **Google Drive** | `Tek3Prevision data.json` sur le Drive | Le plus récent gagne, le `localStorage` sert de cache. Un bouton « Drive » dans la barre affiche l'état de la synchro. Le Vivi Dashboard lit ce fichier pour les deadlines et les crédits par roadblock. |
+| Mode                           | Où                                     | Détail                                                                                                                                                                                                   |
+| ------------------------------ | -------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Ce navigateur** (par défaut) | `localStorage`                         | Rien ne quitte l'appareil                                                                                                                                                                                |
+| **Google Drive**               | `Tek3Prevision data.json` sur le Drive | Le plus récent gagne, le `localStorage` sert de cache. Un bouton « Drive » dans la barre affiche l'état de la synchro. Le Vivi Dashboard lit ce fichier pour les deadlines et les crédits par roadblock. |
 
 Pour activer le mode Drive :
 
-1. Mettre dans `NEXT_PUBLIC_GOOGLE_CLIENT_ID` le **même** client OAuth que ToDoCharts et le Vivi Dashboard.
+1. Mettre dans `NEXT_PUBLIC_GOOGLE_CLIENT_ID`.
 2. Dans la Google Cloud Console, ajouter l'origine du site (ex. `https://tek3-prevision.vercel.app`, et `http://localhost:3000` en local) aux « Origines JavaScript autorisées » de ce client.
 
 > [!IMPORTANT]
