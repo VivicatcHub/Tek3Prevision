@@ -1,5 +1,7 @@
 # Tek3Prevision
 
+[![CI](https://github.com/VivicatcHub/Tek3Prevision/actions/workflows/ci.yml/badge.svg)](https://github.com/VivicatcHub/Tek3Prevision/actions/workflows/ci.yml)
+
 Suivi visuel des roadblocks, projets et crédits de l'année Tek3 : une frise (Gantt) des projets avec leur statut, et un calcul de crédits validés/prévus par roadblock.
 
 **En ligne :** [tek3-prevision.vercel.app](https://tek3-prevision.vercel.app)
