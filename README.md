@@ -1,6 +1,17 @@
-# Tek3
+# Tek3Prevision
 
 Suivi visuel des roadblocks, projets et crédits de l'année Tek3 : une frise (Gantt) des projets avec leur statut, et un calcul de crédits validés/prévus par roadblock.
+
+**En ligne :** [tek3-prevision.vercel.app](https://tek3-prevision.vercel.app)
+
+![Résumé des crédits par roadblock](docs/screenshots/summary.png)
+
+![Planning des projets semaine par semaine](docs/screenshots/planning.png)
+
+## Prérequis
+
+- [Node.js](https://nodejs.org) ≥ 20.9
+- npm
 
 ## Lancer le projet
 
@@ -11,26 +22,42 @@ npm run dev
 
 Ouvrir [http://localhost:3000](http://localhost:3000).
 
-## Contribuer
+Optionnel, pour la synchro Google Drive : créer un `.env.local` à la racine.
 
-Toute contribution passe par une Pull Request (pas de push direct sur `main`).
-
-1. Crée une branche
-2. Fais tes changements (`npm run lint` avant de push)
-3. Ouvre une PR
-
-## Déploiement
-
-Le projet est prêt pour un déploiement sans configuration sur [Vercel](https://vercel.com) (détection automatique de Next.js).
+```bash
+NEXT_PUBLIC_GOOGLE_CLIENT_ID=<id du client OAuth Google>
+```
 
 ## Stockage : navigateur ou Google Drive
 
-Dans **Réglages → Stockage**, on choisit où sont gardés les crédits obtenus et prévus :
+Dans **Réglages → Stockage**, on choisit où sont gardés les crédits obtenus et prévus.
 
-- **Ce navigateur** (par défaut) : `localStorage` uniquement.
-- **Google Drive** : les crédits sont enregistrés dans `Tek3Prevision data.json` sur le Drive (le plus récent gagne, le `localStorage` sert de cache). Un bouton « Drive » dans la barre affiche l'état de la synchro. Le Vivi Dashboard lit ce fichier pour afficher les deadlines et les crédits par roadblock.
+![Page Réglages](docs/screenshots/settings.png)
 
-- Variable d'environnement `NEXT_PUBLIC_GOOGLE_CLIENT_ID` : le **même** client OAuth que ToDoCharts et le Vivi Dashboard (le scope `drive.file` ne montre un fichier qu'aux applications du même client).
-- Dans la Google Cloud Console, ajouter l'origine du site (ex. `https://tek3-prevision.vercel.app`, et `http://localhost:3000` en local) aux « Origines JavaScript autorisées » de ce client.
+| Mode | Où | Détail |
+| ---- | -- | ------ |
+| **Ce navigateur** (par défaut) | `localStorage` | Rien ne quitte l'appareil |
+| **Google Drive** | `Tek3Prevision data.json` sur le Drive | Le plus récent gagne, le `localStorage` sert de cache. Un bouton « Drive » dans la barre affiche l'état de la synchro. Le Vivi Dashboard lit ce fichier pour les deadlines et les crédits par roadblock. |
 
-Sans la variable, seul le stockage navigateur est proposé et l'app marche comme avant.
+Pour activer le mode Drive :
+
+1. Mettre dans `NEXT_PUBLIC_GOOGLE_CLIENT_ID` le **même** client OAuth que ToDoCharts et le Vivi Dashboard.
+2. Dans la Google Cloud Console, ajouter l'origine du site (ex. `https://tek3-prevision.vercel.app`, et `http://localhost:3000` en local) aux « Origines JavaScript autorisées » de ce client.
+
+> [!IMPORTANT]
+> Le scope `drive.file` ne montre un fichier qu'aux applications du même client OAuth : un autre client ne verra pas les données.
+
+> [!NOTE]
+> Sans la variable, seul le stockage navigateur est proposé et l'app marche comme avant.
+
+## Déploiement
+
+Le projet se déploie sans configuration sur [Vercel](https://vercel.com) (détection automatique de Next.js). Ajouter `NEXT_PUBLIC_GOOGLE_CLIENT_ID` dans les variables d'environnement du projet Vercel pour le mode Drive.
+
+## Contribuer
+
+Voir [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## Licence
+
+Réutilisation libre, y compris commerciale, en mentionnant « Vivicaty » : voir [LICENSE.md](LICENSE.md).
