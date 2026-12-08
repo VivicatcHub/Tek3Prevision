@@ -43,3 +43,10 @@ next-env.d.ts
 # markdown
 *.md
 !README.md
+!LICENSE.md
+!CONTRIBUTING.md
+AVIS.md
+
+# editors
+.vscode/
+.idea/
