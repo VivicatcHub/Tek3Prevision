@@ -4,7 +4,7 @@
 
 Suivi visuel des roadblocks, projets et crédits de l'année Tek3 : une frise (Gantt) des projets avec leur statut, et un calcul de crédits validés/prévus par roadblock.
 
-**En ligne :** [tek3-prevision.vercel.app](https://tek3-prevision.vercel.app)
+**En ligne :** [tek3.fdh.lol](https://tek3.fdh.lol)
 
 ![Résumé des crédits par roadblock](docs/screenshots/summary.png)
 
@@ -44,7 +44,7 @@ Dans **Réglages → Stockage**, on choisit où sont gardés les crédits obtenu
 Pour activer le mode Drive :
 
 1. Mettre dans `NEXT_PUBLIC_GOOGLE_CLIENT_ID`.
-2. Dans la Google Cloud Console, ajouter l'origine du site (ex. `https://tek3-prevision.vercel.app`, et `http://localhost:3000` en local) aux « Origines JavaScript autorisées » de ce client.
+2. Dans la Google Cloud Console, ajouter l'origine du site (ex. `https://tek3.fdh.lol`, et `http://localhost:3000` en local) aux « Origines JavaScript autorisées » de ce client.
 
 > [!IMPORTANT]
 > Le scope `drive.file` ne montre un fichier qu'aux applications du même client OAuth : un autre client ne verra pas les données.
